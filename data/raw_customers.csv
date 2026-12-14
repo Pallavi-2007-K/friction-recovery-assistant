@@ -1,0 +1,21 @@
+session_id,product_name,category,cart_value,journey_stage,last_action,payment_retries,dwell_time_sec,promo_attempts,promo_failed,past_returns,support_chat_or_review,timestamp
+SESS_101,iPhone 15 128GB,Electronics,69999,Checkout,Payment_Failed,3,190,0,0,0,OTP timeout and bank server declined card,2026-12-14 09:10:00
+SESS_102,Nike Air Max SC,Footwear,7495,Product_Page,Product_Page_Loop,0,430,0,0,1,Is UK 8 narrow or normal fit?,2026-12-14 09:14:00
+SESS_103,Sony WH-1000XM5,Electronics,24990,Delivery_Check,Checked_Delivery_Date,0,225,0,0,0,Shows delivery after my weekend trip,2026-12-14 09:18:00
+SESS_104,boAt Airdopes 141,Audio,1299,Checkout,Shipping_Fee_Exit,0,145,0,0,0,Rs 99 shipping fee on low value item,2026-12-14 09:22:00
+SESS_105,Zara Overshirt,Apparel,4990,Cart_Promo,Promo_Code_Error,0,275,2,2,0,FESTIVE15 code says invalid for this cart,2026-12-14 09:26:00
+SESS_106,LG 27in IPS Monitor,Electronics,19499,Product_Page,Price_Comparison_Tabs,0,510,0,0,0,Comparing warranty and price elsewhere,2026-12-14 09:30:00
+SESS_107,Puma Running Tee,Apparel,1499,Policy_Check,Return_Policy_Check,0,185,0,0,2,Worried about exchange size availability,2026-12-14 09:35:00
+SESS_108,Philips Air Fryer HD9252,Home_Appliances,8299,Cart_Review,Post_Purchase_Complaint,1,240,0,0,1,Last replacement took too long last month,2026-12-14 09:40:00
+SESS_109,OnePlus Nord CE4,Smartphones,24999,Checkout,Payment_Failed,2,175,0,0,0,UPI collect request expired twice,2026-12-14 09:44:00
+SESS_110,Levi's 511 Jeans,Apparel,3299,Product_Page,Product_Page_Loop,0,390,0,0,0,Unsure between 32 and 34 waist size,2026-12-14 09:48:00
+SESS_111,Titan Analog Watch,Accessories,5495,Delivery_Check,Checked_Delivery_Date,0,200,0,0,0,Need gift delivered before Friday,2026-12-14 09:52:00
+SESS_112,Minimalist Serum Kit,Beauty,1199,Checkout,Shipping_Fee_Exit,0,130,0,0,0,Handling fee added at final step,2026-12-14 09:56:00
+SESS_113,Keychron K2 Keyboard,Electronics,8999,Cart_Promo,Promo_Code_Error,0,250,1,1,0,Tried new user coupon but not applicable,2026-12-14 10:01:00
+SESS_114,Samsung Galaxy Tab S9 FE,Tablets,34999,Product_Page,Price_Comparison_Tabs,0,480,0,0,0,Checking S-Pen bundle and bank offer,2026-12-14 10:05:00
+SESS_115,Allen Solly Polo,Apparel,1799,Policy_Check,Return_Policy_Check,0,160,0,0,2,Checked refund timeline before paying,2026-12-14 10:10:00
+SESS_116,Prestige Induction Cooktop,Home_Appliances,2699,Cart_Review,Post_Purchase_Complaint,0,215,0,0,1,Had a service visit delay earlier,2026-12-14 10:15:00
+SESS_117,Dyson Hair Dryer Case,Accessories,3990,Checkout,Payment_Failed,1,155,0,0,0,Card international/limit block error,2026-12-14 10:20:00
+SESS_118,Decathlon Running Shoes,Footwear,2999,Product_Page,Product_Page_Loop,0,365,0,0,0,Reading arch support reviews repeatedly,2026-12-14 10:25:00
+SESS_119,Noise ColorFit Watch,Wearables,2499,Delivery_Check,Checked_Delivery_Date,0,170,0,0,0,Unclear if express slot is available,2026-12-14 10:30:00
+SESS_120,Forest Essentials Lip Balm,Beauty,950,Cart_Promo,Promo_Code_Error,0,140,2,2,0,Promo code expired at midnight,2026-12-14 10:35:00
